@@ -13,7 +13,8 @@ Note that this Wiki page might not describe the best way to get it working in Ec
 # Steps
 1) Download Scala. Choose scala-2.9.3.zip for a manual install and unzip it. (scala-2.9.3.msi might have a small PATH variable bug.) Note that this document might not be compatible with a different version of Scala, because Hyperscala isn't updated to 2.10 at this moment (22 March 2013) due to some bugs.
 
-TODO BELOW THIS LINE
+===== TODO BELOW THIS LINE ================
+
 2) Set PATH and SCALA_HOME vars
 
 3) Edit eclipse.ini to increase xmx
