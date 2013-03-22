@@ -11,4 +11,5 @@ This page describes how to get Hyperscala running using the following tools:
 
 # Steps
 1) Download Scala. Choose scala-2.9.3.zip for a manual install. (scala-2.9.3.msi might have a small PATH variable bug.) Note that this document might not be compatible with a different version of Scala, because Hyperscala isn't updated to 2.10 at this moment (22 March 2013) due to some bugs.
+
 2) TODO
