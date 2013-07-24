@@ -1,4 +1,5 @@
 # Tutorials and Examples
+* [Hyperscala ScalaDocs](http://build.sgine.org/job/hyperscala/javadoc)
 * [Hyperscala website: hyperscala.org](http://www.hyperscala.org/) (examples)
 * [Hyperscala: An Introduction](http://www.matthicks.com/2013/01/hyperscala-introduction.html)
 * [Hyperscala: Getting Started](http://www.matthicks.com/2013/01/hyperscala-getting-started.html)
