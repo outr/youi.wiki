@@ -7,5 +7,5 @@
 * [Running Hyperscala from Eclipse](https://github.com/darkfrog26/hyperscala/wiki/Running-Hyperscala-from-Eclipse)
 
 # Help and Support
-* Chat with on IRC @ Freenode in our #hyperscala channel
+* Chat on IRC @ Freenode in our #hyperscala channel
 * [Get commercial support for Hyperscala](mailto:support@outr.com)
