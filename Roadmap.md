@@ -39,6 +39,7 @@
     * [ ] SBT plugin to simplify build setup (especially management and sharing of generated JS)
     * [ ] Ability to create an app with only three classes (client, server, and shared)
     * [ ] Create a template project (maybe Giter8)
+    * [ ] Updates for Codacy
     
 ## Features for 0.5.0 (Future)
 
