@@ -43,6 +43,7 @@
     
 ## Features for 0.5.0 (Future)
 
+* [X] TypedContainer for better hierarchical type-safety
 * [ ] Border support in DrawableComponent
 * [ ] PSD import tool
 * [ ] Serializable / Deserializable JSON structure for UI
