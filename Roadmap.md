@@ -41,7 +41,7 @@
     * [ ] Create a template project (maybe Giter8)
     * [ ] Updates for Codacy
     
-## Features for 0.5.0 (Future)
+## Features for 0.5.0 (In-Progress)
 
 * [X] TypedContainer for better hierarchical type-safety
 * [ ] Border support in DrawableComponent
