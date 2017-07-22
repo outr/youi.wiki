@@ -46,6 +46,15 @@
     * [X] Provide simple classes to extend for client, server, and shared
     * [X] SBT plugin to simplify build setup (especially management and sharing of generated JS)
     * [X] Ability to create an app with only three classes (client, server, and shared)
+    * [X] Standardize Scala.js generation via SBT plugin
+        * [X] output "application.js" to "jvm/src/main/resources/app/" path
+        * [X] convenience functionality to inject Scala.js file into a handler
+    * [X] Communication.connection should have a default implementation to avoid expecting it as an implementation
+    * [X] Remove the necessity of SinglePageApplication by making optional configuration in the application
+    * [X] Provide a mechanism to need only extend YouIApplication trait and Client/Server Application
+    * [X] Remove necessary `cached` method implementation in ClientApplication
+    * [X] Remove "main" method requirement entirely and use Profig as launching point
+    * [X] Provide support in Screen to leverage io.youi.http for path matching functionality (URLMatcher)
     * [ ] Create a template project (maybe Giter8)
     * [ ] Updates for Codacy
     
