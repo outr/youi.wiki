@@ -34,20 +34,20 @@
 
 ## Features for 0.6.0 (Future)
 
-* [ ] Major cleanup and simplification of writing a web application
-    * [ ] Provide simple classes to extend for client, server, and shared
-    * [ ] SBT plugin to simplify build setup (especially management and sharing of generated JS)
-    * [ ] Ability to create an app with only three classes (client, server, and shared)
-    * [ ] Create a template project (maybe Giter8)
-    * [ ] Updates for Codacy
-    
-## Features for 0.5.0 (In-Progress)
-
-* [X] TypedContainer for better hierarchical type-safety
 * [ ] Border support in DrawableComponent
 * [ ] PSD import tool
 * [ ] Serializable / Deserializable JSON structure for UI
 * [ ] Scrolling Container support
+    
+## Features for 0.5.0 (In-Progress)
+
+* [X] TypedContainer for better hierarchical type-safety
+* [ ] Major cleanup and simplification of writing a web application
+    * [X] Provide simple classes to extend for client, server, and shared
+    * [X] SBT plugin to simplify build setup (especially management and sharing of generated JS)
+    * [X] Ability to create an app with only three classes (client, server, and shared)
+    * [ ] Create a template project (maybe Giter8)
+    * [ ] Updates for Codacy
     
 ## Features for 0.4.0 (Released 2017.06.17)
 
