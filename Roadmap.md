@@ -38,6 +38,7 @@
 * [ ] PSD import tool
 * [ ] Serializable / Deserializable JSON structure for UI
 * [ ] Scrolling Container support
+* [ ] Updates for Codacy
     
 ## Features for 0.5.0 (In-Progress)
 
@@ -56,7 +57,6 @@
     * [X] Remove "main" method requirement entirely and use Profig as launching point
     * [X] Provide support in Screen to leverage io.youi.http for path matching functionality (URLMatcher)
     * [ ] Create a template project (maybe Giter8)
-    * [ ] Updates for Codacy
     
 ## Features for 0.4.0 (Released 2017.06.17)
 
