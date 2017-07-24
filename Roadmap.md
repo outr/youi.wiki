@@ -32,7 +32,7 @@
     * [ ] Form layout
     * [ ] Stack layout
 
-## Features for 0.6.0 (Future)
+## Features for 0.6.0 (In-Progress)
 
 * [ ] Border support in DrawableComponent
 * [ ] PSD import tool
@@ -40,10 +40,10 @@
 * [ ] Scrolling Container support
 * [ ] Updates for Codacy
     
-## Features for 0.5.0 (In-Progress)
+## Features for 0.5.0 (Released 2017.07.23)
 
 * [X] TypedContainer for better hierarchical type-safety
-* [ ] Major cleanup and simplification of writing a web application
+* [X] Major cleanup and simplification of writing a web application
     * [X] Provide simple classes to extend for client, server, and shared
     * [X] SBT plugin to simplify build setup (especially management and sharing of generated JS)
     * [X] Ability to create an app with only three classes (client, server, and shared)
