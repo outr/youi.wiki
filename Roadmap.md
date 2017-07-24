@@ -57,7 +57,7 @@
     * [X] Remove "main" method requirement entirely and use Profig as launching point
     * [X] Provide support in Screen to leverage io.youi.http for path matching functionality (URLMatcher)
     * [X] Create an example project (https://github.com/outr/youi-example)
-    * [ ] Add a getting started tutorial to the wiki
+    * [X] Add a getting started tutorial to the wiki
     
 ## Features for 0.4.0 (Released 2017.06.17)
 
