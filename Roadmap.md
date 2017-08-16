@@ -34,11 +34,16 @@
 
 ## Features for 0.6.0 (In-Progress)
 
-* [ ] Border support in DrawableComponent
+* [ ] Upgrade to direct canvas functionality instead of using Pixi.js
+* [ ] Border support in Component
 * [ ] PSD import tool
 * [ ] Serializable / Deserializable JSON structure for UI
 * [ ] Scrolling Container support
+  * [ ] ScrollBar
 * [ ] Updates for Codacy
+* [ ] Cross-build for Scala.js 0.6.x and 1.x
+* [X] Upgrade to SBT 1.0
+* [ ] RectangularSelection HTML element for drag selection
     
 ## Features for 0.5.0 (Released 2017.07.23)
 
