@@ -42,6 +42,7 @@
   * [ ] ScrollBar
 * [ ] Updates for Codacy
 * [ ] Cross-build for Scala.js 0.6.x and 1.x
+* [ ] Cross-build for Scala 2.13
 * [X] Upgrade to SBT 1.0
 * [ ] RectangularSelection HTML element for drag selection
     
