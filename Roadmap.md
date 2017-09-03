@@ -21,18 +21,21 @@
     * [ ] Rich text segments
     * [ ] Multi-line support or explicit single-line support
 
-## Features for 0.7.0 (Future)
+## Features for 0.7.0 (In-Progress)
 
 * [ ] SVG import tool
 * [ ] AI import tool
-* [ ] VideoPaint
+* [ ] Touch scroll acceleration
+* [ ] ScrollBar
+* [ ] ComponentPaint for better integration of Image and Video painting
 * [ ] Layout managers
     * [ ] Flow layout
-    * [ ] Grid layout
     * [ ] Form layout
     * [ ] Stack layout
+* [ ] Re-integrate Codacy for SBT 1.0
+* [ ] Cross-build for Scala 2.13
 
-## Features for 0.6.0 (In-Progress)
+## Features for 0.6.0 (Released 2017.09.03)
 
 * [X] Migration of `ui` module to be a cross-project instead of Scala.js only
 * [X] Added RoundedRectangle to drawable functionality
@@ -42,6 +45,7 @@
 * [X] Replace direct use of `KeyboardEvent` in hypertext and component with `KeyEvent`
 * [X] Layout support in AbstractContainer
     * [X] VerticalLayout
+    * [X] GridLayout
 * [X] Update dom Template to utilize Profig instead of limiting to environment variable for load path
 * [X] New `spatial` package to do matrix and other spatial math
 * [X] Remove uPickle and rely exclusively on Circe for pickling
@@ -52,15 +56,15 @@
 * [X] Update Color to be an AnyVal wrapper to use the memory footprint of a `Long`
 * [X] `Selection` HTML feature for rectangular and individual selection
 * [X] Upgrade to direct canvas functionality instead of using Pixi.js
-* [ ] Border support in Component
-* [ ] PSD import tool
-* [ ] Serializable / Deserializable JSON structure for UI
-* [ ] Scrolling Container support
-  * [ ] ScrollBar
-* [ ] Updates for Codacy
-* [ ] Cross-build for Scala.js 0.6.x and 1.x
-* [ ] Cross-build for Scala 2.13
+* [X] Border support in Component
+* [X] Padding support in Component
+* [X] Scrolling Container support
+    * [X] Mouse support
+    * [X] Touch support
+* [X] AbstractContainer only draws children within viewable area for better performance
+* [X] Support Client to Server basic logging for better information control from the server.
 * [X] Upgrade to SBT 1.0
+* [X] Texture, Gradient, and Video paint support
     
 ## Features for 0.5.0 (Released 2017.07.23)
 
