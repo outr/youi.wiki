@@ -12,7 +12,7 @@
     * [ ] iOS
     * [ ] Android
     
-## Features for 0.8.0 (Future)
+## Features for 0.8.0 (In-Progress)
 
 * [ ] Selectable Text in Canvas for copy/paste
 * [ ] TextInput in Canvas for editable editable text
@@ -21,19 +21,24 @@
     * [ ] Rich text segments
     * [ ] Multi-line support or explicit single-line support
 
-## Features for 0.7.0 (In-Progress)
+## Features for 0.7.0 (Released 2017.09.25)
 
-* [ ] SVG import tool
-* [ ] AI import tool
-* [ ] Touch scroll acceleration
-* [ ] ScrollBar
-* [ ] ComponentPaint for better integration of Image and Video painting
-* [ ] Layout managers
-    * [ ] Flow layout
-    * [ ] Form layout
-    * [ ] Stack layout
-* [ ] Re-integrate Codacy for SBT 1.0
-* [ ] Cross-build for Scala 2.13
+* [X] ScrollBar visual support
+* [X] ComponentPaint for better integration of Image and Video painting
+* [X] Paint.modified to support mutating paints
+* [X] Widget as common root for canvas and hypertext Components
+* [X] Layout migration to build on Widget instead of Component
+* [X] Flow layout
+* [X] Opacity on Component in Canvas
+* [X] Create Component.actual for pre-multiplied values
+* [X] Convenience functionality in HttpHandlerBuilder to create a restful end-point
+* [X] Better error handling support in HttpClient
+* [X] Event propagation in canvas
+* [X] GoogleFonts integration
+* [X] Streaming Content support in HttpResponse
+    * [X] Convenience functionality for streaming ZIP
+* [X] Fixes and improvements regarding proxying functionality
+* [X] Update ServerApplication.addTemplate to work as proper fallback (not apply if content is already defined by another handler).
 
 ## Features for 0.6.0 (Released 2017.09.03)
 
