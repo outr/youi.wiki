@@ -38,7 +38,7 @@
 * [X] Streaming Content support in HttpResponse
     * [X] Convenience functionality for streaming ZIP
 * [X] Fixes and improvements regarding proxying functionality
-* [X] Update ServerApplication.addTemplate to work as proper fallback (not apply if content is already defined by another handler).
+* [X] Update ServerApplication.addTemplate to work as proper fallback (not apply if content is already defined by another handler)
 
 ## Features for 0.6.0 (Released 2017.09.03)
 
