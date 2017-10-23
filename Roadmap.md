@@ -15,6 +15,7 @@
 
 ## Features for 0.9.0 (Future)
 
+* [ ] `Font` support for `WrapMode` (`None`, `Clip`, `Ellipsis`, `Hyphenate`, and `Word`)
 * [ ] `NativeFont` to represent browser-rendered fonts
 * [ ] Selectable Text in Canvas for copy/paste
 * [ ] TextInput in Canvas for editable editable text
