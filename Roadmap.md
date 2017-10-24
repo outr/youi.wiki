@@ -17,6 +17,9 @@
 
 * [ ] `Font` support for `WrapMode` (`None`, `Clip`, `Ellipsis`, `Hyphenate`, and `Word`)
 * [ ] `NativeFont` to represent browser-rendered fonts
+* [ ] `Animation` `Drawable` to represent multi-frame animations
+  * [ ] Multiple keyframes, delays, repeats, etc.
+  * [ ] Support GIFs (https://github.com/rfrench/gify)
 * [ ] Selectable Text in Canvas for copy/paste
 * [ ] TextInput in Canvas for editable editable text
     * [ ] Editing features
