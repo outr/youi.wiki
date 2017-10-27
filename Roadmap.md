@@ -13,7 +13,7 @@
     * [ ] Android
 * [ ] Examples site and full cleanup of examples
 
-## Features for 0.9.0 (Future)
+## Features for 0.9.0 (In-Progress)
 
 * [ ] `NativeFont` to represent browser-rendered fonts
 * [ ] Selectable Text in Canvas for copy/paste
