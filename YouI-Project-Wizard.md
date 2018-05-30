@@ -10,7 +10,7 @@ It would be extremely useful for YouI to have a web-based wizard to help build a
 ## Import frontend (if chosen)
 * Import PSD
 * Import HTML template
- * Detect Bootstrap
+** Detect Bootstrap
 
 ## Type of frontend (if chosen)
 * Basic HTML
