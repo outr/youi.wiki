@@ -31,12 +31,64 @@
 * [ ] `RichText` to render stylized text
     * [ ] DSL for cleanly representing
     * [ ] JSON format for inline, loading, and exporting
+* [ ] Better Server error logging (URL, request info, etc.)
 * [ ] Examples site and full cleanup of examples
 
 ## Features for 0.9.0 (In-Progress)
 
-* [ ] Better Server error logging (URL, request info, etc.)
-    
+* [X] Introduction of cross-support for HTML components and Canvas components interworking
+    * [X] Removal of `Renderer` entirely and each canvas component has its own `html.Canvas` instance
+    * [X] Integration of `z-index` as `depth` value
+    * [X] Proper management of each component to position and size via HTML properties
+    * [X] Proper layering and testing of theme support
+* [X] Better text rendering performance with `CachedFont`
+* [X] Support for "reload on ratio change"
+* [X] Support for fixed zoom ratio for fixed applications that should not zoom
+* [X] Better event support
+* [X] Border
+* [X] Ignore events
+* [X] Overflow
+* [X] RateLimited for updateTransform and updateRendering
+* [X] Navigation between UI examples
+* [X] Creation of a new logo
+* [X] Major upgrade of URL support
+* [X] Addition of Component.root
+* [X] Shared core Component
+* [X] Cross-platform support for HttpClient
+* [X] Better support for error handling in HttpClient
+* [X] Auto-retry support for HttpClient
+* [X] HttpClient Interceptor functionality to handle before/after request/response
+* [X] Fix client-side error support
+* [X] HttpClient RateLimiter Interceptor
+* [X] Added DNS override support for HttpClient (for implementations that support it)
+* [X] Updating of JVMHttpClient to use OkHttp instead of Apache HttpAsyncClient
+* [X] Simplification and optimization of Color
+* [X] HTML support for fonts
+* [X] Creation of GoogleFont integration with WebFontLoader
+* [X] Server-side filtering and DSL for routing
+* [X] Updated to latest version of dependencies
+* [X] Updated HttpStatus to be represented as a case class
+* [X] Added ValidationError support
+* [X] Created Restful trait to more easily build server-side services
+* [X] Early stage Bootstrap functionality support
+* [X] Added HttpRequest.timestap to include knowledge of when the request was made
+* [X] Creation of Dimension type
+* [X] Added depth support for Component
+* [X] Screen.title functionality to manage the browser's title
+* [X] Better measuring support
+* [X] Improvements to error support (proper traces) in Scala.js
+* [X] Parallax scrolling support introduced
+* [X] Created LocalStorage and SessionStorage functionality to simplify working with client-side storage and retrieval
+* [X] General purpose Delta functionality in the server
+* [X] Created ProxyCache to support local caching and serving of remote resources
+* [X] Simplification of Session support
+* [X] Added dom support for byName and oneByName
+* [X] Updated ServerApplication.addTemplate to support Content lookup instead of requiring a java.io.File directory
+* [X] Removed UI elements auto-firing overrides for attributes and styles
+* [X] Preliminary EmailAddress support
+* [X] Created BytesContent as a Content implementation to represent an Array[Byte]
+* [X] Added math operators for Size
+
 ## Features for 0.8.0 (Released 2017.10.27)
 
 * [X] Major cleanup and simplification of Component internals
