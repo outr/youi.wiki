@@ -1,10 +1,5 @@
 ## Features for 1.0.0 (Future)
 
-* [ ] Communication generation functionality
-    * [ ] Support for server communication to generate RESTful endpoints
-    * [ ] Support auto-generation of client or server if not annotations defined for implementation
-    * [ ] Avoid lookups from falling through the cracks if no end-point is found
-    * [ ] Better support for lookup of implementation (avoid package and naming matching as it's easy to mess up)
 * [ ] Optimization module
     * [ ] CSS merging, cleanup, minification, and optimization support.
     * [ ] HTML minification and optimization support.
@@ -39,7 +34,15 @@
 * [ ] Better Server error logging (URL, request info, etc.)
 * [ ] Examples site and full cleanup of examples
 
-## Features for 0.9.0 (In-Progress)
+## Features for 0.10.0 (In-Progress)
+
+* [ ] Communication generation functionality
+    * [ ] Support for server communication to generate RESTful endpoints
+    * [ ] Support auto-generation of client or server if not annotations defined for implementation
+    * [ ] Avoid lookups from falling through the cracks if no end-point is found
+    * [ ] Better support for lookup of implementation (avoid package and naming matching as it's easy to mess up)
+
+## Features for 0.9.0 (Released 2018.11.04)
 
 * [X] Introduction of cross-support for HTML components and Canvas components interworking
     * [X] Removal of `Renderer` entirely and each canvas component has its own `html.Canvas` instance
