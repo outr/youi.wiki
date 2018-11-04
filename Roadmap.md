@@ -31,11 +31,11 @@
 * [ ] `RichText` to render stylized text
     * [ ] DSL for cleanly representing
     * [ ] JSON format for inline, loading, and exporting
-* [ ] Better Server error logging (URL, request info, etc.)
 * [ ] Examples site and full cleanup of examples
 
 ## Features for 0.10.0 (In-Progress)
 
+* [ ] Better Server error logging (URL, request info, etc.)
 * [ ] Communication generation functionality
     * [ ] Support for server communication to generate RESTful endpoints
     * [ ] Support auto-generation of client or server if not annotations defined for implementation
