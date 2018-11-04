@@ -1,5 +1,10 @@
 ## Features for 1.0.0 (Future)
 
+* [ ] Communication generation functionality
+    * [ ] Support for server communication to generate RESTful endpoints
+    * [ ] Support auto-generation of client or server if not annotations defined for implementation
+    * [ ] Avoid lookups from falling through the cracks if no end-point is found
+    * [ ] Better support for lookup of implementation (avoid package and naming matching as it's easy to mess up)
 * [ ] Optimization module
     * [ ] CSS merging, cleanup, minification, and optimization support.
     * [ ] HTML minification and optimization support.
