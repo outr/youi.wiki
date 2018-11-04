@@ -41,6 +41,7 @@
     * [ ] Support auto-generation of client or server if not annotations defined for implementation
     * [ ] Avoid lookups from falling through the cracks if no end-point is found
     * [ ] Better support for lookup of implementation (avoid package and naming matching as it's easy to mess up)
+* [ ] Support screen transactions (set on activate and rollback on deactivate)
 
 ## Features for 0.9.0 (Released 2018.11.04)
 
