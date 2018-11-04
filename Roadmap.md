@@ -11,10 +11,6 @@
     * [ ] Linux
     * [ ] iOS
     * [ ] Android
-* [ ] Examples site and full cleanup of examples
-
-## Features for 0.9.0 (In-Progress)
-
 * [ ] `NativeFont` to represent browser-rendered fonts
 * [ ] Selectable Text in Canvas for copy/paste
 * [ ] TextInput in Canvas for editable editable text
@@ -35,6 +31,10 @@
 * [ ] `RichText` to render stylized text
     * [ ] DSL for cleanly representing
     * [ ] JSON format for inline, loading, and exporting
+* [ ] Examples site and full cleanup of examples
+
+## Features for 0.9.0 (In-Progress)
+
 * [ ] Better Server error logging (URL, request info, etc.)
     
 ## Features for 0.8.0 (Released 2017.10.27)
