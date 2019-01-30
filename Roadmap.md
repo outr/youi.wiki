@@ -33,15 +33,37 @@
     * [ ] JSON format for inline, loading, and exporting
 * [ ] Examples site and full cleanup of examples
 
-## Features for 0.10.0 (In-Progress)
+## Features for 0.11.0 (In-Progress)
 
-* [ ] Better Server error logging (URL, request info, etc.)
-* [ ] Communication generation functionality
-    * [ ] Support for server communication to generate RESTful endpoints
-    * [ ] Support auto-generation of client or server if not annotations defined for implementation
-    * [ ] Avoid lookups from falling through the cracks if no end-point is found
-    * [ ] Better support for lookup of implementation (avoid package and naming matching as it's easy to mess up)
-* [ ] Support screen transactions (set on activate and rollback on deactivate)
+## Features for 0.10.0 (Released 2019.01.30)
+
+* [X] Better ScreenState support
+* [X] Proper Asynchronous and Non-Blocking Integration for HttpHandler and server implementations
+* [X] Screen.register support to apply specific variable changes that set on activate and remove on deactivate
+* [X] Better Server error logging (URL, request info, etc.)
+* [X] Better support for Path instead of String where practical
+* [X] Better RestfulHandler support for injection and multiple paths of data
+* [X] Updated Communication to ignore non-public methods
+* [X] Added Cookie support for SameSite
+* [X] Created FormSupport for better UI form integration and functionality
+* [X] Created Time.delay for cross-platform, asynchronous wait-state
+* [X] History.anchor to support easier SPA integration
+* [X] Updates and improvements to session functionality and configuration
+* [X] Added init() and load() to ScreenManager for more consistent and page-specific state management
+* [X] Better Error Handling support
+* [X] Fixed bugs in Communication moving from proprietary format to JSON
+* [X] Improvements to date header parsing
+* [X] Added session support to HttpClient
+* [X] Updated HttpClient to use an HttpClientConfig
+* [X] Updated Server.init to return Future for better asynchronous startup functionality
+* [X] Created basic Maintenance library to support application maintenance
+* [X] Improved UI functionality to better support measured
+* [X] Created HTMLTextInput
+* [X] Better UI support for existing elements
+* [X] Added proper binary support for WebSockets
+* [X] Added session config support to forceSecure to work with proxied situations better
+* [X] Added Modal trait for easier modal support in Bootstrap
+* [X] Complete re-write of SessionManager to be simpler to implement, and more powerful to use
 
 ## Features for 0.9.0 (Released 2018.11.04)
 
